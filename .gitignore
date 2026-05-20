@@ -1,0 +1,10 @@
+# never commit local secrets / device config
+.ssh/
+.config/
+.git-credentials
+*.key
+*.pem
+
+# node / build
+node_modules/
+dist/
